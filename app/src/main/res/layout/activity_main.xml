@@ -1,0 +1,103 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/pozadina"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+>
+
+    <EditText
+        android:id="@+id/etId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="ID"
+        android:inputType="number" />
+    <EditText
+        android:id="@+id/etIme"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ime" />
+    <EditText
+        android:id="@+id/etEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="E-mail" />
+    <EditText
+        android:id="@+id/etUlica"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ulica" />
+    <EditText
+        android:id="@+id/etGrad"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Grad" />
+    <TextView
+        android:id="@+id/tvBrojac"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Zapis 0 od 0"
+        android:textAlignment="center"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:padding="16dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/btnPrethodni"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_margin="4dp"
+            app:icon="@drawable/outline_arrow_back_ios_24"
+            app:iconGravity="textStart"
+            app:iconSize="32dp"
+            app:iconTint="@android:color/white"
+            app:iconPadding="0dp" />
+        <Button
+            android:id="@+id/btnSpremi"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_margin="4dp"
+            app:iconGravity="textStart"
+            app:iconSize="32dp"
+            app:iconTint="@android:color/white"
+            app:iconPadding="0dp"
+            app:icon="@drawable/outline_save_24"/>
+        <Button
+            android:id="@+id/btnObrisi"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_margin="4dp"
+            app:iconGravity="textStart"
+            app:iconSize="32dp"
+            app:iconTint="@android:color/white"
+            app:iconPadding="0dp"
+            app:icon="@drawable/outline_delete_24"/>
+        <Button
+            android:id="@+id/btnUcitaj"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_margin="4dp"
+            app:iconGravity="textStart"
+            app:iconSize="32dp"
+            app:iconTint="@android:color/white"
+            app:iconPadding="0dp"
+            app:icon="@drawable/outline_file_open_24"/>
+
+        <Button
+            android:id="@+id/btnSljedeci"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_margin="4dp"
+            app:icon="@drawable/outline_arrow_forward_ios_24"
+            app:iconGravity="textStart"
+            app:iconSize="32dp"
+            app:iconTint="@android:color/white"
+            app:iconPadding="0dp" />
+    </LinearLayout>
+</LinearLayout>
